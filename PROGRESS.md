@@ -1,5 +1,20 @@
 # Implementation checkpoint
 
+## Public project preview · 2026-12-19
+
+[Open the staff handoff example](https://nanaaddodba.github.io/AI-Sales-Customer-Support-SaaS/).
+The `project-site/` directory on `feat/project-preview` (7696bdc) is published
+independently on `gh-pages` (e9cd443). HTTPS, asset integrity, and the three
+steps passed on the live site. See [deployment evidence](docs/evidence/project-preview.md).
+The walkthrough uses sample text only. Application staging and production remain
+undeployed. No release gates changed.
+
+The default branch still contains the original foundation. Continue integration
+on the identity-based MVP line (M0), then durable support (C1–C4). Preserve
+unrelated local files. The earlier foundation checkpoint follows.
+
+## Foundation checkpoint
+
 Updated: 2026-10-20 (Europe/Berlin).
 Current phase: P01 foundation implemented and verified locally and in hosted CI.
 Next phase: P02 — identity, database and tenant boundaries (B1–B4).

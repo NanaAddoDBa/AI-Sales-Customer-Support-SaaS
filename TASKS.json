@@ -2,7 +2,7 @@
   "schema_version": 1,
   "prepared_on": "2026-10-20",
   "source": "docs/reference/verified-status-and-checklist.md",
-  "status_note": "Reconciled against actual Windows checkout, clean-checkout verification and hosted CI on 2026-10-20. Foundation evidence only; later acceptance gates remain open.",
+  "status_note": "Foundation verified on 2026-10-20. The static project preview was published and verified on 2026-12-19 (docs/evidence/project-preview.md). Application staging and production gates remain open.",
   "allowed_overall_statuses": [
     "open",
     "in_progress",
