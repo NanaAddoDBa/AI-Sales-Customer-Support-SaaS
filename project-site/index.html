@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1"
+		/>
+		<meta
+			name="description"
+			content="Explore how AI Sales & Customer Support handles a staff handoff when an automated reply is already in progress."
+		/>
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+		/>
+		<title>When a human takes over · AI Sales &amp; Customer Support</title>
+		<link
+			rel="icon"
+			href="./chat.svg"
+		/>
+		<link
+			rel="stylesheet"
+			href="./style.css"
+		/>
+		<script
+			src="./preview.js"
+			defer
+		></script>
+	</head>
+	<body>
+		<header>
+			<strong
+				><img
+					src="./chat.svg"
+					alt=""
+				/>Sales &amp; Support</strong
+			>
+			<a
+				href="https://github.com/NanaAddoDBa/AI-Sales-Customer-Support-SaaS"
+				>Project source <span aria-hidden="true">↗</span></a
+			>
+		</header>
+		<main>
+			<div class="intro">
+				<h1>When a human <em>takes over.</em></h1>
+				<p>
+					What happens when a staff member steps in while an AI reply
+					is still being written? Walk through a sample conversation.
+				</p>
+			</div>
+			<section aria-labelledby="sample">
+				<div class="panel">
+					<div class="bar">
+						<h2 id="sample">
+							<svg
+								viewBox="0 0 24 24"
+								aria-hidden="true"
+							>
+								<path
+									d="M5 18a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H10l-5 4z"
+								/>
+							</svg>
+							Sample conversation
+						</h2>
+						<button
+							id="restart"
+							aria-label="Restart conversation"
+							title="Restart conversation"
+							hidden
+						>
+							<svg
+								viewBox="0 0 24 24"
+								aria-hidden="true"
+							>
+								<path d="M21 5v6h-6M21 11a9 9 0 1 0 0 4" />
+							</svg>
+						</button>
+					</div>
+					<div class="shopper">
+						<p class="speaker">Shopper</p>
+						<p class="bubble">
+							Can I exchange this for a smaller size?
+						</p>
+					</div>
+					<div
+						aria-live="polite"
+						aria-atomic="true"
+					>
+						<p class="speaker">
+							<svg
+								viewBox="0 0 24 24"
+								aria-hidden="true"
+							>
+								<path
+									id="avatar"
+									d="M10 5q1 8 9 9-8 1-9 9-1-8-9-9 8-1 9-9Zm9-4q.6 3.4 4 4-3.4.6-4 4-.6-3.4-4-4 3.4-.6 4-4Z"
+								/>
+							</svg>
+							<span id="speaker">AI assistant</span>
+						</p>
+						<p
+							class="bubble"
+							id="message"
+						>
+							Drafting a reply…
+						</p>
+						<div class="note">
+							<svg
+								viewBox="0 0 24 24"
+								aria-hidden="true"
+							>
+								<circle
+									cx="12"
+									cy="12"
+									r="10"
+								/>
+								<path
+									id="symbol"
+									d="M12 6v6h5"
+								/>
+							</svg>
+							<div>
+								<strong id="status">Reply pending</strong>
+								<p id="detail">
+									The shopper hasn’t received a reply yet.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<div
+				class="actions"
+				hidden
+			>
+				<button id="advance">
+					<span id="action">Take over</span
+					><span aria-hidden="true">→</span>
+				</button>
+				<div
+					class="steps"
+					aria-hidden="true"
+				>
+					<i></i><i></i><i></i>
+				</div>
+				<span><span id="step">1</span> / 3</span>
+			</div>
+			<noscript
+				>When staff take over, the pending draft is blocked. It stays
+				blocked even if the assistant resumes. Enable JavaScript to step
+				through the example.</noscript
+			>
+		</main>
+		<footer>
+			<p>AI Sales &amp; Customer Support · Interactive preview</p>
+			<a
+				href="https://github.com/NanaAddoDBa/AI-Sales-Customer-Support-SaaS/blob/90bff1ea5f2eff07b13a962b4822eeed0cd97714/packages/backend/src/modules/conversations/domain/control.ts"
+				>Handoff logic <span aria-hidden="true">↗</span></a
+			>
+		</footer>
+	</body>
+</html>
